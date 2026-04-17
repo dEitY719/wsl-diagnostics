@@ -1,0 +1,44 @@
+# ============================================================
+# wsl-diagnostics .gitignore
+# ============================================================
+
+# 실행 로그 (개인 정보 포함 가능성 있어 절대 커밋 금지)
+logs/
+*.log
+*.transcript
+
+# HNS.data 백업 파일 (Repair 스크립트가 생성)
+HNS.data.bak*
+*.bak_*
+
+# PowerShell 모듈 캐시
+*.psmodule
+
+# VSCode 설정 (개인 설정이라 제외)
+.vscode/
+!.vscode/settings.json.example
+!.vscode/extensions.json
+
+# Windows 시스템 파일
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS (다른 환경에서 열 경우 대비)
+.DS_Store
+
+# 임시 파일
+*.tmp
+*.temp
+~$*
+
+# 민감 정보 (혹시 모를 사고 방지)
+*.secret
+*.key
+.env
+.env.*
+!.env.example
+
+# Pester 테스트 결과 (향후 테스트 추가 시)
+TestResults/
+coverage.xml
